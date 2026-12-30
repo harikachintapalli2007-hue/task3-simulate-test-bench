@@ -1,0 +1,6 @@
+test_id,test_description,expected_result,observed_result,status,evidence
+V01,"Normal: reset=0, enable=1, input_a=1, input_b=1",1,1,PASS,Self-checking testbench: normal_all_enabled
+V02,"Reset priority: reset=1, enable=1, input_a=1, input_b=1",0,0,PASS,Self-checking testbench: reset_priority
+V03,"Enable disabled: reset=0, enable=0, input_a=1, input_b=1",0,0,PASS,Self-checking testbench: enable_low
+V04,"Missing/unknown input: input_a=x; other inputs 1, reset=0",x,x,PASS,Four-state simulation checks output_y === 1'bx
+V05,"Invalid/high-impedance input: input_b=z; other inputs 1, reset=0",x or z,x,PASS,Bitwise AND with Z input resolves to X in four-state Verilog

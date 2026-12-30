@@ -1,0 +1,7 @@
+field,example,meaning_or_unit
+case_id,T01,Synthetic identifier; preserve as text
+reset,0,Active-high reset; 1 forces output low
+enable,0,Enable input; binary 0 or 1
+input_a,0,Input A; binary 0 or 1
+input_b,0,Input B; binary 0 or 1
+expected_output,0,Expected controller output; binary 0 or 1

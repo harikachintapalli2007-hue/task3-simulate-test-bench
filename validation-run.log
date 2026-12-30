@@ -1,0 +1,10 @@
+SIMULATE FIRMWARE - VALIDATION RUN
+Environment: Python 3 standard library; local synthetic practice data
+Normal case command: python simulator.py --input input/practice-data.csv --output output/sensor-simulation-output.csv
+Observed: SUCCESS: processed 24 records; ALERT=13; NORMAL=11
+Output: /mnt/data/simulate_firmware_submission/output/sensor-simulation-output.csv
+Empty input case: python simulator.py --input validation/empty-input.csv --output validation/empty-output.csv
+Observed: NO DATA: input file contains zero records; output was not generated. (return code 0)
+Constraint case: python simulator.py --input validation/invalid-negative-value.csv --output validation/invalid-output.csv
+Observed: ERROR: line 2: value and threshold must be non-negative (return code 2)
+All three validation cases passed their stated expectations.
